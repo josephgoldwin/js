@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mystyle {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="light"></h1>
+   
+    <button id="onclick">Light ON</button>
+    <button id="onclick1">Light OFF</button>
+    <script>
+        const on = document.getElementById("light");
+   
+        const click = document.getElementById("onclick");
+        const click1 = document.getElementById("onclick1");
+
+        click.addEventListener("click", () => {
+            on.innerHTML = "Light ON";
+            on.style.backgroundColor = "yellow";
+        });
+        click1.addEventListener("click", () => {
+            on.innerHTML = "Light OFF";
+            on.style.backgroundColor = "blue";
+        });
+    </script>
+</body>
+
+</html>

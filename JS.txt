@@ -1,0 +1,139 @@
+1)Array
+2)object
+3)Functions
+
+A Functions is a block of reusable code that perform a specific task
+
+The function is mainly using for perform a simple simple task
+
+No Need to create a new process every time staticly. 
+
+using function we perform dynamic process
+
+when you call the function it will perform a process
+
+leo function - checking the all process good
+
+
+3 type 
+Normal function declaration - old
+
+1)function declaration - es1 - es5
+function function_name(parameter){
+return value;
+}
+when ever you call 
+------------------------------------------
+
+es6+ - Function Expression
+You declare the variable function
+
+
+2)arrow function
+const add = () => document.write("Hello world");
+const add = () => {document.write("Hello world");}
+
+3)anonymous function
+
+let add=function(){
+ document.write("Hello world");
+}
+
+add();
+
+-----------------------------------------------------------------
+
+1) console only print in word
+
+
+------------------------------------------------------------------
+
+1)3 function difffernt 
+2)function declartion vs function expression
+3)Normal function 
+4)Arrow function 
+5)Normal function  vs Arrow function
+6)parameters
+7)arguments
+8)default parameter
+
+
+
+callback function -> function 
+clousor
+
+
+
+
+-------------------------------------------------------------------------
+
+
+
+
+Array Methods
+for loop for array
+function
+for loop
+
+
+
+Method 
+
+1)push()
+To add the elements at a end of a array
+
+2)pop()
+
+remove array last value
+
+3)unshift()
+
+To add the elements at a front of a array
+
+4)shift()
+
+To remove the elements at a front of a array
+
+5)includes() 
+
+includes only boolean values return
+
+
+6)indexof()
+
+to show a index value of array
+
+7)slice()
+
+copy part of array
+
+8)splice(startindex,count,extra_addd)
+  splice(2,3,"gold","joseph")
+
+add and remove 
+
+
+9)join()
+
+convert array string
+
+10)reverse()
+
+array reverse value
+
+11)sort()
+assending order
+
+const new=arr.sort((a,b)=>a-b);
+console.log(new);
+
+
+
+
+
+
+
+
+
+
+

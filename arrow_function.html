@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function Example</title>
+</head>
+
+<body>
+
+    <script>
+        // 1)String Function
+        function name() {
+            document.write("Joseph Goldwin");
+        }
+        name();
+        document.write("<br>");
+
+        // 2)integer Function
+        function num() {
+            document.write(1109);
+        }
+        num();
+        document.write("<br>");
+
+        // 3)Boolean Function
+        function bool() {
+            document.write(true);
+        }
+        bool();
+        document.write("<br>");
+
+        // 4)Array Function
+        function arr() {
+            let a = [1, 2, 3, 4, 5];
+            document.write(a);
+        }
+        arr();
+        document.write("<br>");
+
+        // 5)Object Function
+        function obj() {
+            let person = {
+                firstName: "Joseph",
+                lastName: "Goldwin"
+            };
+            document.write(person.firstName + " " + person.lastName);
+        }
+        obj();
+        document.write("<br>");
+
+        // 6)Function with Parameters
+        function add(x, y) {
+            document.write(x + y);
+        }
+        add(5, 10);
+        document.write("<br>");
+
+        // 7)Function with Return Value
+        function multiply(a, b) {
+            return a * b;
+        }
+        let result = multiply(5, 10);
+        document.write(result);
+        document.write("<br>");
+        // 8)Anonymous Function
+        let anon = function() {
+            document.write("anonymous function");
+        };
+        anon();
+        document.write("<br>");
+
+        // 9)Self-Invoking Function
+        (function() {
+            document.write("self-invoking function");
+        })();
+        document.write("<br>");
+        // 10)Arrow Function
+        let arrow = () => {
+            document.write("SLA Academy");
+        };
+        arrow();
+        document.write("<br>");
+        // 11)Function Inside Function
+        function outer() {
+            function inner() {
+                document.write("Inner Function");
+            }
+            inner();
+        }
+        outer();
+        document.write("<br>");
+        // 12)Callback Function
+        function greet(name, callback) {
+            document.write("Hello " + name + "<br>");
+            callback();
+        }
+
+        function callMe() {
+            document.write("I am callback function");
+        }
+        greet("Joseph", callMe);
+        document.write("<br>");
+        // 13)Recursive Function
+        function factorial(n) {
+            if (n === 0 || n === 1) {
+                return 1;
+            } else {
+                return n * factorial(n - 1);
+            }
+        }
+        let num1 = 5;
+        let fact = factorial(num1);
+        document.write("Factorial of " + num1 + " is " + fact);
+        document.write("<br>");
+        // 14)Function with Default Parameters
+        function greetUser(name = "Guest") {
+            document.write("Hello " + name);
+        }
+        greetUser();
+        document.write("<br>");
+
+        // 15)Function with Rest Parameters
+        function sum(...numbers) {
+            let total = 0;
+            for (let num of numbers) {
+                total += num;
+            }
+            document.write("Sum: " + total);
+        }
+        sum(1, 2, 3, 4, 5);
+        document.write("<br>");
+        // 16)Function with Spread Operator
+        function display(a, b, c) {
+            document.write(a + ", " + b + ", " + c);
+        }
+        let nums = [10, 20, 30];
+        display(...nums);
+        document.write("<br>");
+        // 17)Function Hoisting
+        hoist();
+
+        function hoist() {
+            document.write("Function Hoisting");
+        }
+        document.write("<br>");
+        // 18)Function Expression
+        let funcExp = function() {
+            document.write("Function Expression");
+        };
+        funcExp();
+        document.write("<br>");
+        // 19)Arrow Function with Parameters
+        let arrowParam = (x, y) => {
+            document.write(x * y);
+        };
+        arrowParam(5, 100);
+        document.write("<br>");
+        // 20)Arrow Function with Implicit Return
+        let arrowImplicit = x => x + 10;
+        document.write(arrowImplicit(5));
+        document.write("<br>");
+        // 21)Function with Multiple Return Values
+        function multiReturn() {
+            return [1, 2, 3];
+        }
+        let [a, b, c] = multiReturn();
+        document.write(a + ", " + b + ", " + c);
+        document.write("<br>");
+        // 22)Function with Object as Return Value
+        function returnObject() {
+            return {
+                x: 1,
+                y: 2,
+                z: 3
+            };
+        }
+        let {
+            x,
+            y,
+            z
+        } = returnObject();
+        document.write(x + ", " + y + ", " + z);
+        document.write("<br>");
+        // 23)Function with Closure
+        function outerFunc() {
+            let outerVar = "I am outside!";
+
+            function innerFunc() {
+                document.write(outerVar);
+            }
+            innerFunc();
+        }
+        outerFunc();
+        document.write("<br>");
+        // 24)Function with IIFE and Parameters
+        (function(x, y) {
+            document.write("IIFE with parameters: " + (x + y));
+        })(5, 10);
+        document.write("<br>");
+        // 25)Function with Method in Object
+        let objMethod = {
+            name: "Joseph",
+            greet: function() {
+                document.write("Hello " + this.name);
+            }
+        };
+        objMethod.greet();
+    </script>
+
+</body>
+
+</html>

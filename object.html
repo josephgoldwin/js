@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    // const obj = {
+    //     name: "sairam",
+    //     age: 21,
+    //     city: "hyd",
+    //     skills: ["html", "css", "js"]
+    // }
+    // for (let key in obj) {
+    //     document.write(key + " : " + obj[key] + "<br>");
+    // }
+
+    let college = {
+        name: "SRM University",
+        Location: "Chennai",
+        courses: ["CSE", "ECE", "MECH"],
+        passedOut: 2023,
+        address: {
+            street: "SRM Nagar",
+            city: "Kattankulathur",
+            state: "Tamil Nadu"
+        },
+        marks: [90, 85, 88, 92, 65],
+        Grads: ["O", "A", "A+", "B+", "B", "U"],
+        confirm_pass: [true, false]
+    }
+
+
+
+    for (let key in college) {
+        document.write(key + " : " + college[key] + "<br>");
+    }
+</script>
+</body>
+
+</html>
